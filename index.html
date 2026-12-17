@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WCOGEO geoprocessamento</title>
+<meta name="claude:search" content="Proposta de novo site institucional para uma empresa de geoprocessamento e sistemas de informação geográfica para prefeituras. Página escura em petróleo e verde, com foto aérea de cidade, produtos GIS explicados, lista pesquisável de municípios atendidos, projetos e contato por WhatsApp. Landing page, site de empresa de GIS.">
+<meta name="description" content="Desde 2003, a WCOGEO cria sistemas de informação geográfica para prefeituras: cadastro urbano, Planta Genérica de Valores, regularização fundiária, saúde, educação e ação social. 33 municípios atendidos em MT, RO e BA.">
+<meta property="og:title" content="WCOGEO · Tecnologia em geoprocessamento">
+<meta property="og:description" content="Sistemas GIS sob medida para prefeituras desde 2003.">
+<meta property="og:image" content="img/city-rio-claro.jpg">
+<link rel="icon" type="image/svg+xml" href="img/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"WCOGEO","url":"https://www.wcogeo.com/","foundingDate":"2003","telephone":"+55 65 3027-3950","address":{"@type":"PostalAddress","streetAddress":"R. Barão de Melgaço, Edifício Work Tower","addressLocality":"Cuiabá","addressRegion":"MT","postalCode":"78020-800","addressCountry":"BR"}}</script>
+<style>
+:root{color-scheme:dark;--bg:#07111b;--deep:#0b1a24;--petrol:#102b34;--line:#1d3a44;--ink:#eef4f2;--mute:#9fb3b8;--green:#64b99a;--green2:#8fd6b8;--sun:#fbbf24;--paper:#f4f8f7;--pink:#0f1f1c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Poppins,system-ui,"Segoe UI",sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{line-height:1.08;margin:0;font-weight:700;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4vw,46px)}
+p{margin:0}
+.band{padding-block:clamp(48px,7vw,104px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--mute);font-size:17px;max-width:62ch}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.btn.pri{background:var(--green);color:#06231a}
+.btn.pri:hover{background:var(--green2)}
+.btn.ghost{border-color:#ffffff40;color:var(--ink)}
+.btn svg{width:20px;height:20px}
+
+/* nav */
+header{position:sticky;top:0;z-index:20;background:#07111bd9;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff12}
+nav{display:flex;align-items:center;gap:28px;height:72px;max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+nav .logo img{height:30px;width:auto}
+nav .links{display:flex;gap:26px;margin-left:auto;font-weight:500;font-size:15px}
+nav .links a{text-decoration:none;color:var(--mute)}
+nav .links a:hover{color:var(--ink)}
+nav .btn{min-height:42px;padding:0 18px;font-size:15px}
+.menu{display:none;margin-left:auto;background:none;border:0;color:var(--ink);width:44px;height:44px}
+@media(max-width:900px){nav .links{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line)}nav .links.open{display:flex}nav .links a{padding:14px max(5vw,16px)}.menu{display:block}nav .cli{display:none}}
+
+/* hero */
+.hero{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);min-height:min(88vh,760px);background:var(--bg)}
+.hero .txt{display:flex;flex-direction:column;justify-content:center;gap:24px;padding:clamp(40px,6vw,80px) clamp(16px,4vw,56px) clamp(40px,6vw,80px) max(5vw,16px);max-width:680px;margin-left:auto}
+.hero h1{font-size:clamp(36px,5vw,56px);font-weight:800}
+.hero h1 em{font-style:normal;color:var(--green)}
+.hero .row{display:flex;flex-wrap:wrap;gap:12px}
+.hero .pic{position:relative;overflow:hidden;background:url(img/city-rio-claro.jpg) center/cover}
+.hero .pic::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 0,#07111b00 28%),linear-gradient(0deg,#07111bb0,#07111b00 40%)}
+.hero .pic svg{position:absolute;inset:0;width:100%;height:100%}
+.tag{position:absolute;right:clamp(16px,3vw,40px);bottom:clamp(16px,3vw,40px);background:#07111be6;border:1px solid var(--line);border-radius:14px;padding:14px 18px;font-size:13px;color:var(--mute);backdrop-filter:blur(8px)}
+.tag b{display:block;color:var(--ink);font-size:15px}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.hero .pic{min-height:340px;order:-1}.hero .pic::before{background:linear-gradient(0deg,var(--bg),#07111b00 50%)}.hero .txt{margin:0;max-width:none}}
+
+/* figures */
+.figs{background:var(--petrol);border-block:1px solid var(--line)}
+.figs .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.fig b{display:block;font-size:clamp(34px,4.4vw,52px);font-weight:800;line-height:1;color:var(--green)}
+.fig span{color:var(--mute);font-size:15px}
+@media(max-width:700px){.figs .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* about */
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.about img{border-radius:24px;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border:1px solid var(--line)}
+.about .lead{margin-top:20px}
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:36px}
+.pillars div{border-top:2px solid var(--green);padding-top:14px}
+.pillars b{display:block;font-size:16px}
+.pillars span{color:var(--mute);font-size:14px}
+@media(max-width:860px){.about .wrap{grid-template-columns:1fr}.pillars{grid-template-columns:1fr}}
+
+/* products */
+.prod{background:var(--paper);color:#0d1d24}
+.prod .lead{color:#4a5f66}
+.groups{display:grid;gap:44px;margin-top:44px}
+.group h3{font-size:14px;font-weight:600;color:#2f7d62;margin-bottom:16px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
+.card{background:#fff;border:1px solid #dbe6e3;border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:12px}
+.card .ic{width:52px;height:52px;border-radius:14px;background:#e3f3ec;display:grid;place-items:center;color:#1d6b51}
+.card .ic svg{width:28px;height:28px}
+.card h4{margin:0;font-size:21px}
+.card p{color:#44585f;font-size:15px}
+.card.wide{background:var(--petrol);color:var(--ink);border:0}
+.card.wide p{color:var(--mute)}
+.card.wide .ic{background:#64b99a22;color:var(--green)}
+.card.wide a{margin-top:auto;color:var(--green);font-weight:600}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:44px;counter-reset:s}
+.steps li{list-style:none;position:relative;padding:0 20px 0 0}
+.steps li::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--green);color:#06231a;font-weight:800;position:relative;z-index:1}
+.steps li::after{content:"";position:absolute;top:21px;left:44px;right:0;border-top:2px dashed var(--line)}
+.steps li:last-child::after{display:none}
+.steps b{display:block;margin:16px 0 6px;font-size:18px}
+.steps span{color:var(--mute);font-size:15px}
+.steps{padding:0}
+@media(max-width:860px){.steps{grid-template-columns:1fr;gap:28px}.steps li::after{top:44px;left:21px;right:auto;bottom:-28px;border-top:0;border-left:2px dashed var(--line)}}
+
+/* clients */
+.cli-band{background:var(--deep);border-block:1px solid var(--line)}
+.cli-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,5vw,72px);margin-top:40px}
+.bars div{margin-bottom:22px}
+.bars .h{display:flex;justify-content:space-between;font-weight:600;margin-bottom:8px}
+.bars .h span{color:var(--green)}
+.bars i{display:block;height:14px;border-radius:7px;background:var(--green)}
+.bars .t{height:14px;border-radius:7px;background:#ffffff10}
+.filter{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+.filter input{flex:1 1 220px;height:48px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:16px Poppins,sans-serif;padding:0 16px}
+.filter button{height:48px;padding:0 18px;border-radius:12px;border:1px solid var(--line);background:none;color:var(--mute);font:500 15px Poppins,sans-serif;cursor:pointer}
+.filter button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#06231a}
+.chips{display:flex;flex-wrap:wrap;gap:8px;max-height:360px;overflow:auto;padding-right:4px}
+.chips span{background:#ffffff0b;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:14px}
+.chips span small{color:var(--green);font-weight:600;margin-left:6px}
+.none{color:var(--mute)}
+@media(max-width:860px){.cli-grid{grid-template-columns:1fr}}
+
+/* projects */
+.projs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:40px}
+.proj{background:var(--petrol);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.proj img{aspect-ratio:4/3;object-fit:cover;width:100%;height:auto}
+.proj div{padding:20px 22px 24px}
+.proj h3{font-size:19px}
+.proj dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:12px 0 0;font-size:14px;color:var(--mute)}
+.proj dd{margin:0;color:var(--ink)}
+@media(max-width:860px){.projs{grid-template-columns:1fr}}
+
+/* cta */
+.cta{background:var(--green);color:#06231a}
+.cta .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px}
+.cta h2{max-width:20ch}
+.cta p{margin-top:12px;font-size:17px;max-width:52ch}
+.cta .btn.pri{background:#07111b;color:#fff}
+.cta .btn.ghost{border-color:#06231a55;color:#06231a}
+
+footer{background:var(--bg)}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:32px}
+footer img{height:32px;width:auto;margin-bottom:14px}
+footer h4{margin:0 0 10px;font-size:15px}
+footer p,footer a{color:var(--mute);font-size:14px;text-decoration:none;display:block;line-height:1.9}
+footer a:hover{color:var(--ink)}
+footer .copy{display:block;border-top:1px solid var(--line);margin-top:40px;padding-top:20px;font-size:13px;color:var(--mute)}
+@media(max-width:860px){footer .wrap{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){footer .wrap{grid-template-columns:1fr}}
+
+.wa{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px #0006}
+.wa svg{width:30px;height:30px;fill:#fff}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+<header>
+<nav aria-label="Principal">
+ <a class="logo" href="#inicio" aria-label="WCOGEO, início"><img src="img/logo-white.svg" alt="WCOGEO" width="137" height="30"></a>
+ <div class="links" id="links">
+  <a href="#sobre">Quem somos</a><a href="#produtos">Produtos</a><a href="#clientes">Clientes</a><a href="#projetos">Projetos</a><a href="#contato">Contato</a>
+ </div>
+ <a class="btn ghost cli" href="https://geoweb.wcogeo.com/login">Sou cliente</a>
+ <button class="menu" id="menu" aria-label="Abrir menu" aria-expanded="false" aria-controls="links"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+</nav>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+ <div class="txt">
+  <h1>Geoprocessamento que mostra a sua cidade <em>como ela é</em></h1>
+  <p class="lead">Desde 2003, a WCOGEO cria sistemas de informação geográfica sob medida para prefeituras: cadastro urbano, Planta Genérica de Valores, regularização fundiária e dados de saúde, educação e ação social no mapa.</p>
+  <div class="row">
+   <a class="btn pri wa-link" href="#"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Solicitar orçamento</a>
+   <a class="btn ghost" href="#produtos">Conhecer os produtos</a>
+  </div>
+ </div>
+ <div class="pic" role="img" aria-label="Foto aérea de São José do Rio Claro, MT, com grade de coordenadas sobreposta">
+  <svg viewBox="0 0 600 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+   <defs><pattern id="g" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#8fd6b8" stroke-opacity=".28" stroke-width="1"/></pattern></defs>
+   <rect width="600" height="600" fill="url(#g)"/>
+   <g stroke="#fbbf24" stroke-width="2" fill="none"><circle cx="330" cy="290" r="38"/><circle cx="330" cy="290" r="6" fill="#fbbf24"/><path d="M330 228v30M330 322v30M268 290h30M362 290h30"/></g>
+  </svg>
+  <div class="tag"><b>São José do Rio Claro · MT</b>Mapeamento urbano · 2022</div>
+ </div>
+</section>
+
+<section class="band figs" aria-label="Números">
+ <div class="wrap" id="figs"></div>
+</section>
+
+<section class="band about" id="sobre">
+ <div class="wrap">
+  <img src="img/drone.jpg" alt="Drone de mapeamento projetando a área levantada sobre o terreno" width="1031" height="941" loading="lazy">
+  <div>
+   <h2>Mais de 20 anos transformando geotecnologia em gestão pública</h2>
+   <p class="lead">Somos especialistas em Sistemas de Informações Geográficas e personalizamos cada produto para a demanda de cada cliente. Nosso compromisso é entregar soluções adaptadas a cada necessidade, com um ambiente de trabalho excepcional para colaboradores e clientes, sempre respeitando as normas e práticas de mercado.</p>
+   <div class="pillars">
+    <div><b>Gerencie sua cidade</b><span>Várias ferramentas de planejamento num só sistema.</span></div>
+    <div><b>Suporte rápido</b><span>Profissionais capacitados ao lado da sua equipe.</span></div>
+    <div><b>Construa com expertise</b><span>Apoio constante, resultados excepcionais.</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band prod" id="produtos">
+ <div class="wrap">
+  <h2>Sete sistemas, uma base geográfica do município</h2>
+  <p class="lead" style="margin-top:16px">Cada secretaria enxerga os seus dados no mapa, e todas trabalham sobre a mesma informação.</p>
+  <div class="groups" id="groups"></div>
+ </div>
+</section>
+
+<section class="band" aria-labelledby="como">
+ <div class="wrap">
+  <h2 id="como">Como trabalhamos</h2>
+  <ol class="steps" id="steps"></ol>
+ </div>
+</section>
+
+<section class="band cli-band" id="clientes">
+ <div class="wrap">
+  <h2>33 prefeituras já gerenciam a cidade com a WCOGEO</h2>
+  <div class="cli-grid">
+   <div class="bars" id="bars" aria-label="Municípios atendidos por estado"></div>
+   <div>
+    <div class="filter">
+     <label for="q" class="sr" style="position:absolute;left:-9999px">Buscar município</label>
+     <input id="q" type="search" placeholder="Buscar seu município" autocomplete="off">
+     <div id="uf" style="display:flex;gap:8px;flex-wrap:wrap"></div>
+    </div>
+    <div class="chips" id="chips" aria-live="polite"></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="projetos">
+ <div class="wrap">
+  <h2>Projetos recentes de mapeamento urbano</h2>
+  <div class="projs" id="projs"></div>
+ </div>
+</section>
+
+<section class="band cta" id="contato">
+ <div class="wrap">
+  <div>
+   <h2>Vamos mapear a sua cidade?</h2>
+   <p>Conte o que sua prefeitura precisa e montamos uma proposta com os sistemas certos. Atendimento pelo WhatsApp ou telefone (65) 3027-3950.</p>
+  </div>
+  <div class="row" style="display:flex;flex-wrap:wrap;gap:12px">
+   <a class="btn pri wa-link" href="#">Falar no WhatsApp</a>
+   <a class="btn ghost" href="tel:+556530273950">Ligar agora</a>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="band">
+ <div class="wrap">
+  <div><img src="img/logo-white.svg" alt="WCOGEO" width="146" height="32"><p>Tecnologia em geoprocessamento desde 2003.<br>Edifício Work Tower · R. Barão de Melgaço, Centro Sul<br>Cuiabá, MT · 78020-800</p></div>
+  <div><h4>Empresa</h4><a href="#sobre">Quem somos</a><a href="#clientes">Clientes</a><a href="#projetos">Projetos</a></div>
+  <div><h4>Produtos</h4><a href="#produtos">Geocid</a><a href="#produtos">Geo PGV</a><a href="#produtos">GeoWeb</a></div>
+  <div><h4>Contato</h4><a href="tel:+556530273950">(65) 3027-3950</a><a class="wa-link" href="#">WhatsApp</a><a href="https://geoweb.wcogeo.com/login">Área do cliente</a></div>
+ </div>
+ <div class="wrap copy">© <span id="yr"></span> WCOGEO. Todos os direitos reservados.</div>
+</footer>
+
+<a class="wa wa-link" href="#" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg></a>
+
+<script>
+{
+const WA='https://wa.me/556530273950?text='+encodeURIComponent('Olá, gostaria de fazer um orçamento!');
+document.querySelectorAll('.wa-link').forEach(a=>{a.href=WA;a.target='_blank';a.rel='noopener'});
+document.getElementById('yr').textContent=new Date().getFullYear();
+const menu=document.getElementById('menu'),links=document.getElementById('links');
+menu.onclick=()=>{const o=links.classList.toggle('open');menu.setAttribute('aria-expanded',o)};
+links.onclick=e=>{if(e.target.tagName==='A'){links.classList.remove('open');menu.setAttribute('aria-expanded',false)}};
+
+const I={
+ city:'<path d="M3 21h18M5 21V8l6-3v16M11 21V3l8 4v14M8 10h0M8 14h0M15 10h0M15 14h0M15 18h0"/>',
+ tag:'<path d="M20 12 12 20 3 11V4h7l10 8Z"/><circle cx="7.5" cy="7.5" r="1.5"/>',
+ doc:'<path d="M14 3H6v18h12V7l-4-4Z"/><path d="M14 3v4h4M9 13l2 2 4-4"/>',
+ edu:'<path d="m2 9 10-5 10 5-10 5L2 9Z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/>',
+ health:'<path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11Z"/><path d="M9 11h6M12 8v6"/>',
+ social:'<circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M15 14.5c3 0 5.5 2 5.5 5"/>',
+ web:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>'
+};
+const ic=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${I[k]}</svg>`;
+const G=[
+ ['Gestão urbana e tributária',[
+  ['city','Geocid','Planejamento e administração urbana com todas as informações da mancha urbana do município: cada componente construtivo e arquitetônico, uma “radiografia” da cidade em tempo real que melhora a arrecadação e apoia a justiça fiscal.'],
+  ['tag','Geo PGV','A Planta Genérica de Valores em GIS, com parâmetros de valorização e memorial de cálculo dos valores venais. Permite simulações e revisões em tempo real, explicadas de forma clara à população.'],
+  ['doc','Geo Fundiária','Regularização fundiária de imóveis urbanos com toda a documentação e peças técnicas no mapa. Prefeitura e cidadão acompanham em que etapa está cada processo.']]],
+ ['Políticas públicas no mapa',[
+  ['edu','Geo Educação','Dados de matrículas, ampliação de rede, desempenho de alunos e escolas e efetividade das políticas, cruzados com a base geográfica para decidir onde investir.'],
+  ['health','Geo Saúde','Integra os levantamentos dos Agentes Comunitários de Saúde e de Endemias em mapas temáticos e gráficos: onde vivem idosos, mulheres chefes de família e outros públicos prioritários.'],
+  ['social','Geo Ação Social','Reúne as ações da área social ligadas à saúde e à educação, consolidando os serviços das secretarias em relatórios e mapas temáticos.']]],
+ ['Plataforma',[
+  ['web','GeoWeb','Todos os produtos na versão web, com acesso seguro, filtros e níveis de permissão que garantem a integridade das informações e do banco de dados.',1]]]
+];
+document.getElementById('groups').innerHTML=G.map(([t,cs])=>`<div class="group"><h3>${t}</h3><div class="cards">${cs.map(([k,n,d,w])=>`<article class="card${w?' wide':''}"><div class="ic">${ic(k)}</div><h4>${n}</h4><p>${d}</p>${w?'<a href="https://geoweb.wcogeo.com/login">Acessar o GeoWeb →</a>':''}</article>`).join('')}</div></div>`).join('');
+
+document.getElementById('steps').innerHTML=[
+ ['Diagnóstico','Entendemos as demandas de cada secretaria e o que o município já tem.'],
+ ['Mapeamento urbano','Levantamento e geoprocessamento da cidade, lote a lote.'],
+ ['Sistema sob medida','Configuramos os produtos certos sobre a mesma base geográfica.'],
+ ['GeoWeb e suporte','Acesso seguro pela web e apoio constante da nossa equipe.']
+].map(([b,s])=>`<li><b>${b}</b><span>${s}</span></li>`).join('');
+
+const C={MT:['Barra do Bugres','Campo Novo do Parecis','Colíder','Comodoro','Cotriguaçu','Diamantino','Guarantã do Norte','Itiquira','Juara','Juruena','Mirassol D’Oeste','Nobres','Nova Mutum','Nova Olímpia','Poconé','Pontes e Lacerda','Porto Esperidião','São José do Rio Claro','São José dos Quatro Marcos','Sapezal','Sorriso','Tangará da Serra','Vale de São Domingos','Vila Bela da Santíssima Trindade'],
+ RO:['Ariquemes','Colorado do Oeste','Guajará-Mirim','Jaru','Ji-Paraná','Nova Mamoré','Ouro Preto do Oeste','Rolim de Moura'],
+ BA:['Porto Seguro']};
+const N={MT:'Mato Grosso',RO:'Rondônia',BA:'Bahia'};
+const all=Object.entries(C).flatMap(([u,l])=>l.map(n=>[n,u])),max=C.MT.length;
+document.getElementById('figs').innerHTML=[['2003','ano de fundação'],[all.length,'prefeituras atendidas'],['7','sistemas GIS integrados'],['3','estados: MT, RO e BA']].map(([b,s])=>`<div class="fig"><b>${b}</b><span>${s}</span></div>`).join('');
+document.getElementById('bars').innerHTML=Object.keys(C).map(u=>`<div><div class="h">${N[u]}<span>${C[u].length}</span></div><div class="t"><i style="width:${Math.max(4,C[u].length/max*100)}%"></i></div></div>`).join('');
+let uf='';const q=document.getElementById('q'),chips=document.getElementById('chips'),ufb=document.getElementById('uf');
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+ufb.innerHTML=[['','Todos'],...Object.keys(C).map(u=>[u,u])].map(([v,t])=>`<button type="button" data-u="${v}" aria-pressed="${v===''}">${t}</button>`).join('');
+const draw=()=>{const f=all.filter(([n,u])=>(!uf||u===uf)&&norm(n).includes(norm(q.value)));chips.innerHTML=f.length?f.map(([n,u])=>`<span>${n}<small>${u}</small></span>`).join(''):'<p class="none">Sua cidade ainda não está aqui. <a href="'+WA+'" target="_blank" rel="noopener">Fale com a gente.</a></p>'};
+ufb.onclick=e=>{const b=e.target.closest('button');if(!b)return;uf=b.dataset.u;ufb.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b))
+;draw()};q.oninput=draw;draw();
+
+document.getElementById('projs').innerHTML=[
+ ['city-nova-olimpia','Nova Olímpia','MT','2023'],['city-rio-claro','São José do Rio Claro','MT','2022'],['city-campo-novo','Campo Novo do Parecis','MT','2019']
+].map(([i,c,u,y])=>`<article class="proj"><img src="img/${i}.jpg" alt="Imagem aérea de ${c}" width="1200" height="900"><div><h3>${c} · ${u}</h3><dl><dt>Serviço</dt><dd>Mapeamento urbano e geoprocessamento</dd><dt>Cliente</dt><dd>Prefeitura Municipal</dd><dt>Ano</dt><dd>${y}</dd><dt>Imagem</dt><dd>Completa</dd></dl></div></article>`).join('');
+}
+</script>
+</body>
+</html>
